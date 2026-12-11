@@ -1,1 +1,1 @@
-adsdsdsd
+Belajar git ignore
